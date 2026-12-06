@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:10:42",
+  "generated_at": "2026-12-06T10:28:41",
   "history": [
     {
       "date": "2025-11-01",
@@ -1616,22 +1616,32 @@
     "end": "2026-12-05"
   },
   "forecast": {
-    "target_date": "2026-12-06",
-    "issued_at": "2026-12-05T21:59:05",
-    "mw": 16345.1,
-    "lo90": 15516.8,
-    "hi90": 17173.4,
-    "lo95": 15138.5,
-    "hi95": 17551.7,
+    "target_date": "2026-12-07",
+    "issued_at": "2026-12-06T10:28:13",
+    "mw": 19235.8,
+    "lo90": 18261.0,
+    "hi90": 20210.5,
+    "lo95": 17815.8,
+    "hi95": 20655.7,
     "model_version": "champion-quantile_hybrid-level-A2_weather_deltas_anomalies",
     "is_champion": true,
     "weather_source": "live_log_evening_lead_1",
     "H": 2,
     "warnings": [
-      "Weather for 5 Dec came from a forecast \u2014 that day has not reached the observational archive yet."
+      "Weather for 6 Dec came from a forecast \u2014 that day has not reached the observational archive yet."
     ]
   },
   "ledger": [
+    {
+      "date": "2026-12-07",
+      "pred": 19235.8,
+      "actual": null,
+      "error": null,
+      "lo90": 18261.0,
+      "hi90": 20210.5,
+      "inside90": null,
+      "is_champion": true
+    },
     {
       "date": "2026-12-06",
       "pred": 16345.1,
@@ -1761,20 +1771,10 @@
       "hi90": 19816.8,
       "inside90": true,
       "is_champion": true
-    },
-    {
-      "date": "2026-11-20",
-      "pred": 19523.5,
-      "actual": 19543.0,
-      "error": -19.5,
-      "lo90": 18534.1,
-      "hi90": 20512.8,
-      "inside90": true,
-      "is_champion": true
     }
   ],
   "live": {
-    "updated_at": "2026-12-05T21:59:03",
+    "updated_at": "2026-12-06T10:28:10",
     "n_issued": 19,
     "n_scored": 18,
     "n_pending": 1,

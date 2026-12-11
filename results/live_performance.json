@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-10T16:56:05",
-  "n_issued": 23,
-  "n_scored": 22,
+  "updated_at": "2026-12-11T18:16:44",
+  "n_issued": 24,
+  "n_scored": 23,
   "n_pending": 1,
   "span": [
     "2026-11-12",
-    "2026-12-09"
+    "2026-12-10"
   ],
-  "mae_mw": 461.7,
-  "mape_pct": 2.466,
-  "bias_mw": -432.6,
+  "mae_mw": 459.8,
+  "mape_pct": 2.451,
+  "bias_mw": -431.8,
   "worst_abs_error_mw": 1430.5,
   "interval_coverage": {
-    "90%": 0.9091,
-    "95%": 0.9091
+    "90%": 0.913,
+    "95%": 0.913
   },
   "n_summer_days": 0,
   "is_provisional": true,

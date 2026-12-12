@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:51:51",
+  "generated_at": "2026-12-12T16:58:10",
   "history": [
     {
       "date": "2025-11-07",
@@ -1616,22 +1616,32 @@
     "end": "2026-12-11"
   },
   "forecast": {
-    "target_date": "2026-12-12",
-    "issued_at": "2026-12-11T18:16:47",
-    "mw": 20251.4,
-    "lo90": 19225.2,
-    "hi90": 21277.6,
-    "lo95": 18756.5,
-    "hi95": 21746.3,
+    "target_date": "2026-12-13",
+    "issued_at": "2026-12-12T16:57:42",
+    "mw": 17119.9,
+    "lo90": 16252.3,
+    "hi90": 17987.4,
+    "lo95": 15856.1,
+    "hi95": 18383.6,
     "model_version": "champion-quantile_hybrid-level-A2_weather_deltas_anomalies",
     "is_champion": true,
     "weather_source": "live_log_evening_lead_1",
     "H": 2,
     "warnings": [
-      "Weather for 11 Dec came from a forecast \u2014 that day has not reached the observational archive yet."
+      "Weather for 12 Dec came from a forecast \u2014 that day has not reached the observational archive yet."
     ]
   },
   "ledger": [
+    {
+      "date": "2026-12-13",
+      "pred": 17119.9,
+      "actual": null,
+      "error": null,
+      "lo90": 16252.3,
+      "hi90": 17987.4,
+      "inside90": null,
+      "is_champion": true
+    },
     {
       "date": "2026-12-12",
       "pred": 20251.4,
@@ -1645,11 +1655,11 @@
     {
       "date": "2026-12-11",
       "pred": 19546.9,
-      "actual": null,
-      "error": null,
+      "actual": 19655.0,
+      "error": -108.1,
       "lo90": 18556.4,
       "hi90": 20537.5,
-      "inside90": null,
+      "inside90": true,
       "is_champion": true
     },
     {
@@ -1761,34 +1771,24 @@
       "hi90": 18837.9,
       "inside90": true,
       "is_champion": true
-    },
-    {
-      "date": "2026-11-26",
-      "pred": 18048.8,
-      "actual": 18275.0,
-      "error": -226.2,
-      "lo90": 17134.2,
-      "hi90": 18963.5,
-      "inside90": true,
-      "is_champion": true
     }
   ],
   "live": {
-    "updated_at": "2026-12-11T18:16:44",
-    "n_issued": 24,
-    "n_scored": 23,
+    "updated_at": "2026-12-12T16:57:39",
+    "n_issued": 25,
+    "n_scored": 24,
     "n_pending": 1,
     "span": [
       "2026-11-12",
-      "2026-12-10"
+      "2026-12-11"
     ],
-    "mae_mw": 459.8,
-    "mape_pct": 2.451,
-    "bias_mw": -431.8,
+    "mae_mw": 445.1,
+    "mape_pct": 2.372,
+    "bias_mw": -418.4,
     "worst_abs_error_mw": 1430.5,
     "interval_coverage": {
-      "90%": 0.913,
-      "95%": 0.913
+      "90%": 0.9167,
+      "95%": 0.9167
     },
     "n_summer_days": 0,
     "is_provisional": true,

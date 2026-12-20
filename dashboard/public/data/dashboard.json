@@ -1,10 +1,6 @@
 {
-  "generated_at": "2026-12-19T18:40:23",
+  "generated_at": "2026-12-20T08:16:27",
   "history": [
-    {
-      "date": "2025-11-14",
-      "mw": 17312.0
-    },
     {
       "date": "2025-11-15",
       "mw": 16790.0
@@ -1600,38 +1596,52 @@
     {
       "date": "2026-12-18",
       "mw": 19694.0
+    },
+    {
+      "date": "2026-12-19",
+      "mw": 19311.0
     }
   ],
   "latest_actual": {
-    "date": "2026-12-18",
-    "mw": 19694.0
+    "date": "2026-12-19",
+    "mw": 19311.0
   },
   "record": {
     "mw": 21724.0,
     "date": "2026-07-14"
   },
   "dataset": {
-    "rows": 4943,
+    "rows": 4944,
     "start": "2013-01-01",
-    "end": "2026-12-18"
+    "end": "2026-12-19"
   },
   "forecast": {
-    "target_date": "2026-12-20",
-    "issued_at": "2026-12-19T18:39:54",
-    "mw": 17061.0,
-    "lo90": 16196.4,
-    "hi90": 17925.6,
-    "lo95": 15801.6,
-    "hi95": 18320.4,
+    "target_date": "2026-12-21",
+    "issued_at": "2026-12-20T08:15:59",
+    "mw": 19226.3,
+    "lo90": 18252.0,
+    "hi90": 20200.6,
+    "lo95": 17807.1,
+    "hi95": 20645.6,
     "model_version": "champion-quantile_hybrid-level-A2_weather_deltas_anomalies",
     "is_champion": true,
     "weather_source": "live_log_evening_lead_1",
     "H": 2,
     "warnings": [
-      "Weather for 19 Dec came from a forecast \u2014 that day has not reached the observational archive yet."
+      "Weather for 20 Dec came from a forecast \u2014 that day has not reached the observational archive yet."
     ]
   },
   "ledger": [
+    {
+      "date": "2026-12-21",
+      "pred": 19226.3,
+      "actual": null,
+      "error": null,
+      "lo90": 18252.0,
+      "hi90": 20200.6,
+      "inside90": null,
+      "is_champion": true
+    },
     {
       "date": "2026-12-20",
       "pred": 17061.0,
@@ -1761,20 +1771,10 @@
       "hi90": 20164.0,
       "inside90": true,
       "is_champion": true
-    },
-    {
-      "date": "2026-12-06",
-      "pred": 16345.1,
-      "actual": 16579.0,
-      "error": -233.9,
-      "lo90": 15516.8,
-      "hi90": 17173.4,
-      "inside90": true,
-      "is_champion": true
     }
   ],
   "live": {
-    "updated_at": "2026-12-19T18:39:51",
+    "updated_at": "2026-12-20T08:15:56",
     "n_issued": 32,
     "n_scored": 31,
     "n_pending": 1,

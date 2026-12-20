@@ -1,5 +1,5 @@
 {
-  "calibrated_at": "2026-12-13T05:45:21",
+  "calibrated_at": "2026-12-20T18:45:37",
   "window_days": 365,
   "window": [
     "2025-11-11",
@@ -46,8 +46,8 @@
     "refit_days": 7,
     "n_predictions": 1016,
     "n_refits": 147,
-    "mae_mw": 479.6631487124502,
-    "bias_mw": 34.03929242886129,
+    "mae_mw": 479.9729067363889,
+    "bias_mw": 34.39698443564878,
     "note": "training uses ERA5 throughout; only the scored row's weather is a forecast, matching how the model is served"
   },
   "coverage": {
@@ -55,7 +55,7 @@
       "nominal": 0.9,
       "realised_coverage": 0.876,
       "mean_width_mw": 1850.6,
-      "interval_score": 3123.5,
+      "interval_score": 3130.7,
       "by_season": {
         "summer": 0.8634,
         "rest": 0.8831
@@ -65,7 +65,7 @@
       "nominal": 0.95,
       "realised_coverage": 0.9429,
       "mean_width_mw": 2538.9,
-      "interval_score": 3954.9,
+      "interval_score": 3969.0,
       "by_season": {
         "summer": 0.9344,
         "rest": 0.9477

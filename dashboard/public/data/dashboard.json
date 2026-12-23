@@ -1,14 +1,6 @@
 {
-  "generated_at": "2026-12-21T22:12:11",
+  "generated_at": "2026-12-23T08:51:31",
   "history": [
-    {
-      "date": "2025-11-16",
-      "mw": 14451.0
-    },
-    {
-      "date": "2025-11-17",
-      "mw": 16342.0
-    },
     {
       "date": "2025-11-18",
       "mw": 16102.0
@@ -1600,56 +1592,74 @@
     {
       "date": "2026-12-20",
       "mw": 17109.0
+    },
+    {
+      "date": "2026-12-21",
+      "mw": 19657.0
+    },
+    {
+      "date": "2026-12-22",
+      "mw": 19597.0
     }
   ],
   "latest_actual": {
-    "date": "2026-12-20",
-    "mw": 17109.0
+    "date": "2026-12-22",
+    "mw": 19597.0
   },
   "record": {
     "mw": 21724.0,
     "date": "2026-07-14"
   },
   "dataset": {
-    "rows": 4945,
+    "rows": 4947,
     "start": "2013-01-01",
-    "end": "2026-12-20"
+    "end": "2026-12-22"
   },
   "forecast": {
-    "target_date": "2026-12-22",
-    "issued_at": "2026-12-21T22:11:42",
-    "mw": 19636.8,
-    "lo90": 18641.7,
-    "hi90": 20631.9,
-    "lo95": 18187.3,
-    "hi95": 21086.4,
+    "target_date": "2026-12-24",
+    "issued_at": "2026-12-23T08:51:03",
+    "mw": 19707.2,
+    "lo90": 18708.5,
+    "hi90": 20705.8,
+    "lo95": 18252.4,
+    "hi95": 21161.9,
     "model_version": "champion-quantile_hybrid-level-A2_weather_deltas_anomalies",
     "is_champion": true,
     "weather_source": "live_log_evening_lead_1",
     "H": 2,
     "warnings": [
-      "Weather for 21 Dec came from a forecast \u2014 that day has not reached the observational archive yet."
+      "Weather for 23 Dec came from a forecast \u2014 that day has not reached the observational archive yet."
     ]
   },
   "ledger": [
     {
-      "date": "2026-12-22",
-      "pred": 19636.8,
+      "date": "2026-12-24",
+      "pred": 19707.2,
       "actual": null,
       "error": null,
+      "lo90": 18708.5,
+      "hi90": 20705.8,
+      "inside90": null,
+      "is_champion": true
+    },
+    {
+      "date": "2026-12-22",
+      "pred": 19636.8,
+      "actual": 19597.0,
+      "error": 39.8,
       "lo90": 18641.7,
       "hi90": 20631.9,
-      "inside90": null,
+      "inside90": true,
       "is_champion": true
     },
     {
       "date": "2026-12-21",
       "pred": 19407.5,
-      "actual": null,
-      "error": null,
+      "actual": 19657.0,
+      "error": -249.5,
       "lo90": 18424.0,
       "hi90": 20390.9,
-      "inside90": null,
+      "inside90": true,
       "is_champion": true
     },
     {
@@ -1761,34 +1771,24 @@
       "hi90": 19813.5,
       "inside90": false,
       "is_champion": true
-    },
-    {
-      "date": "2026-12-08",
-      "pred": 18885.3,
-      "actual": 19374.0,
-      "error": -488.7,
-      "lo90": 17928.3,
-      "hi90": 19842.3,
-      "inside90": true,
-      "is_champion": true
     }
   ],
   "live": {
-    "updated_at": "2026-12-21T22:11:40",
+    "updated_at": "2026-12-23T08:51:00",
     "n_issued": 34,
-    "n_scored": 32,
-    "n_pending": 2,
+    "n_scored": 34,
+    "n_pending": 0,
     "span": [
       "2026-11-12",
-      "2026-12-20"
+      "2026-12-22"
     ],
-    "mae_mw": 397.6,
-    "mape_pct": 2.107,
-    "bias_mw": -278.5,
+    "mae_mw": 382.7,
+    "mape_pct": 2.027,
+    "bias_mw": -268.3,
     "worst_abs_error_mw": 1430.5,
     "interval_coverage": {
-      "90%": 0.9375,
-      "95%": 0.9375
+      "90%": 0.9412,
+      "95%": 0.9412
     },
     "n_summer_days": 0,
     "is_provisional": true,

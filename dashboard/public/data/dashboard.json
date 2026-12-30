@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:25:13",
+  "generated_at": "2026-12-30T23:43:55",
   "history": [
     {
       "date": "2025-11-25",
@@ -1617,12 +1617,12 @@
   },
   "forecast": {
     "target_date": "2026-12-31",
-    "issued_at": "2026-12-30T09:24:43",
-    "mw": 19701.6,
-    "lo90": 18703.2,
-    "hi90": 20699.9,
-    "lo95": 18247.2,
-    "hi95": 21155.9,
+    "issued_at": "2026-12-30T23:43:27",
+    "mw": 19895.7,
+    "lo90": 18887.5,
+    "hi90": 20903.9,
+    "lo95": 18427.0,
+    "hi95": 21364.3,
     "model_version": "champion-quantile_hybrid-level-A2_weather_deltas_anomalies",
     "is_champion": true,
     "weather_source": "live_log_evening_lead_1",
@@ -1634,11 +1634,11 @@
   "ledger": [
     {
       "date": "2026-12-31",
-      "pred": 19701.6,
+      "pred": 19895.7,
       "actual": null,
       "error": null,
-      "lo90": 18703.2,
-      "hi90": 20699.9,
+      "lo90": 18887.5,
+      "hi90": 20903.9,
       "inside90": null,
       "is_champion": true
     },
@@ -1774,10 +1774,10 @@
     }
   ],
   "live": {
-    "updated_at": "2026-12-30T09:24:41",
-    "n_issued": 41,
+    "updated_at": "2026-12-30T23:43:24",
+    "n_issued": 42,
     "n_scored": 40,
-    "n_pending": 1,
+    "n_pending": 2,
     "span": [
       "2026-11-12",
       "2026-12-29"
